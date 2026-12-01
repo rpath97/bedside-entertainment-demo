@@ -1,5 +1,7 @@
 # Bedside Entertainment System — Portfolio Demo
 
+**[Open the live demo](https://bedside-entertainment-demo.onrender.com)**
+
 A clean, browser-based portfolio project by **Ryan Pathirana** demonstrating a bedside entertainment and information interface.
 
 This public repository was created specifically for portfolio use. It contains **no commercial source code, hospital integrations, patient data, production credentials, proprietary TV-control code, or client-specific assets**.
