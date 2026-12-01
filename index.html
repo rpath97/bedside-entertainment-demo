@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ryan Pathirana's browser-based bedside entertainment system portfolio demo.">
+  <title>Bedside Entertainment System | Ryan Pathirana</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <strong class="brand">Bedside <span>Experience</span></strong>
+      <small>Entertainment system portfolio demo</small>
+    </div>
+    <div id="clock" class="clock"></div>
+  </header>
+
+  <div class="portfolio-bar">
+    <span><b>PORTFOLIO DEMO</b> by Ryan Pathirana · All interactions are simulated</span>
+    <div>
+      <button id="backBtn">← Back</button>
+      <button id="homeBtn">Home</button>
+      <button id="aboutBtn">About</button>
+    </div>
+  </div>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="Main sections">
+      <button class="nav-card active" data-target="entertainment"><span>🎬</span>Entertainment</button>
+      <button class="nav-card" data-target="information"><span>ℹ️</span>Information</button>
+      <button class="nav-card" data-target="care"><span>💙</span>My Care</button>
+      <button class="nav-card" data-target="clinical"><span>🖥️</span>Clinical Services</button>
+    </aside>
+
+    <section class="workspace">
+      <section id="home" class="panel hero active-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">INTERACTIVE PORTFOLIO DEMO</p>
+          <h1>A better bedside experience.</h1>
+          <p>Explore entertainment, information, care and connected-device workflows using a browser-safe demonstration.</p>
+          <button class="primary" data-open-section="entertainment">Explore the dashboard →</button>
+        </div>
+      </section>
+
+      <section id="entertainment" class="panel section-panel">
+        <div class="section-heading"><p>ENTERTAINMENT</p><h2>Media & device experiences</h2></div>
+        <div class="card-grid">
+          <button class="feature-card" data-action="tv"><span>📺</span><b>Television</b><small>Animated local preview</small></button>
+          <button class="feature-card" data-action="casting"><span>📲</span><b>Casting</b><small>Simulated pairing flow</small></button>
+          <button class="feature-card" data-action="movies"><span>🎞️</span><b>Movies</b><small>Interactive visual preview</small></button>
+          <button class="feature-card" data-action="radio"><span>🎧</span><b>Radio</b><small>Browser-generated audio</small></button>
+        </div>
+      </section>
+
+      <section id="information" class="panel section-panel">
+        <div class="section-heading"><p>INFORMATION</p><h2>Useful bedside information</h2></div>
+        <div class="card-grid">
+          <button class="feature-card" data-action="welcome"><span>👋</span><b>Welcome</b><small>Sample introduction</small></button>
+          <button class="feature-card" data-action="visiting"><span>🕒</span><b>Visiting Information</b><small>Example guidance panel</small></button>
+          <button class="feature-card" data-action="rights"><span>📄</span><b>Patient Information</b><small>Document-style content</small></button>
+          <button class="feature-card" data-action="support"><span>🫶</span><b>Support</b><small>Example support information</small></button>
+        </div>
+      </section>
+
+      <section id="care" class="panel section-panel">
+        <div class="section-heading"><p>MY CARE</p><h2>Simple patient-facing interactions</h2></div>
+        <div class="card-grid">
+          <button class="feature-card" data-action="checklist"><span>✅</span><b>Discharge Checklist</b><small>Sample progress flow</small></button>
+          <button class="feature-card" data-action="survey"><span>📝</span><b>Experience Survey</b><small>Local-only sample form</small></button>
+          <button class="feature-card" data-action="carerSurvey"><span>💬</span><b>Carer Survey</b><small>Sample feedback interaction</small></button>
+          <button class="feature-card" data-action="careInfo"><span>🧭</span><b>Care Information</b><small>Example information panel</small></button>
+        </div>
+      </section>
+
+      <section id="clinical" class="panel section-panel">
+        <div class="section-heading"><p>CLINICAL SERVICES</p><h2>Connected-screen concepts</h2></div>
+        <div class="card-grid">
+          <button class="feature-card" data-action="sharing"><span>🔌</span><b>Screen Sharing</b><small>Simulated HDMI workflow</small></button>
+          <button class="feature-card" data-action="time"><span>🕘</span><b>Time</b><small>Melbourne clock</small></button>
+          <button class="feature-card" data-action="clinicalInfo"><span>🩺</span><b>Clinical Information</b><small>Example service content</small></button>
+          <button class="feature-card" data-action="device"><span>🖥️</span><b>Device Status</b><small>Simulated bedside device</small></button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="modal">
+    <div class="modal-head">
+      <h2 id="modalTitle"></h2>
+      <button id="closeBtn" aria-label="Close">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
